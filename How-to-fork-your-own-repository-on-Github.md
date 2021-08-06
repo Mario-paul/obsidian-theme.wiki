@@ -1,4 +1,3 @@
-# How to fork your own repository on Github
 https://deanmalone.net/post/how-to-fork-your-own-repo-on-github/
 
 Forking someone’s repository on GitHub is very easy. You just click the Fork button on their repository page, and you will get your own personal copy of their repository in your GitHub account, simply clone it and you’re good to go.
